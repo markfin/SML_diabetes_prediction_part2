@@ -1,0 +1,5 @@
+name: diabetes_prediction_mlflow
+
+entry_points:
+  main:
+    command: "python modelling_tuning.py"
